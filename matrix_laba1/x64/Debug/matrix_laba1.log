@@ -1,0 +1,8 @@
+﻿  AppMan.cpp
+C:\Users\София\Desktop\параша тупая\matrix_laba1\matrix_laba1\AppMan.cpp(154,16): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  ClassMethods.cpp
+  ConsoleApplication1.cpp
+  Line.cpp
+  Symbol.cpp
+  Generating Code...
+  matrix_laba1.vcxproj -> C:\Users\София\Desktop\параша тупая\matrix_laba1\x64\Debug\matrix_laba1.exe
